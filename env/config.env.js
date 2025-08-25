@@ -1,0 +1,3 @@
+const config = {
+  NEWS_API_KEY:"40369a5082b641b2a686956ac57027a2"
+};
